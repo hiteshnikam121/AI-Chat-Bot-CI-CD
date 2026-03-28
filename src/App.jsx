@@ -209,7 +209,7 @@ function App() {
 
       <main className="main-content">
         <TopBar
-          botName={config?.botName || 'Support Assistant'}
+          botName={config?.botName || 'Website Bot'}
           isConnected={!!config && !showConfigModal}
           onOpenSettings={() => setShowConfigModal(true)}
           onClear={clearSession}

@@ -14,11 +14,11 @@ const EyeIcon = ({ show }) => show ? (
 
 export default function ConfigModal({ onSave, existingConfig, onClose }) {
     const [form, setForm] = useState({
-        endpoint: existingConfig?.endpoint || 'https://sudhanshugusain45-9835-resource.cognitiveservices.azure.com/',
-        deployment: existingConfig?.deployment || 'gpt-4o-2024-08-06-project-demo',
+        endpoint: existingConfig?.endpoint || '',
+        deployment: existingConfig?.deployment || '',
         apiKey: existingConfig?.apiKey || '',
-        botName: existingConfig?.botName || 'Support Assistant',
-        systemPrompt: existingConfig?.systemPrompt || 'You are a helpful and professional customer support assistant. Be concise, friendly, and empathetic. Help users solve their problems efficiently.',
+        botName: existingConfig?.botName || '',
+        systemPrompt: existingConfig?.systemPrompt || '',
     });
     const [showKey, setShowKey] = useState(false);
     const [error, setError] = useState('');
